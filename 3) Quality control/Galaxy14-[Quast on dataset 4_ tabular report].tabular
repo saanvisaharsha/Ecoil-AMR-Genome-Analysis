@@ -1,0 +1,23 @@
+Assembly	GCF_048569055_1_ASM4856905v1_genomic_fna
+# contigs (>= 0 bp)	4
+# contigs (>= 1000 bp)	4
+# contigs (>= 5000 bp)	4
+# contigs (>= 10000 bp)	2
+# contigs (>= 25000 bp)	2
+# contigs (>= 50000 bp)	2
+Total length (>= 0 bp)	5771560
+Total length (>= 1000 bp)	5771560
+Total length (>= 5000 bp)	5771560
+Total length (>= 10000 bp)	5758170
+Total length (>= 25000 bp)	5758170
+Total length (>= 50000 bp)	5758170
+# contigs	4
+Largest contig	5662153
+Total length	5771560
+GC (%)	50.61
+N50	5662153
+N90	5662153
+auN	5556432.8
+L50	1
+L90	1
+# N's per 100 kbp	0.00
