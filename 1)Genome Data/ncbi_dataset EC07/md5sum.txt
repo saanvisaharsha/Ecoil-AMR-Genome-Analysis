@@ -1,0 +1,5 @@
+d171487652783d7036afaef789cbbf2d  ncbi_dataset/data/data_summary.tsv
+cc837c2a05593c70746b3ba826a85ff6  ncbi_dataset/data/assembly_data_report.jsonl
+afcc9c45d4da29671ce22ffb2d18846e  ncbi_dataset/data/GCF_048569035.1/GCF_048569035.1_ASM4856903v1_genomic.fna
+1ee755be772ec73c245a6b4cf6c159bf  ncbi_dataset/data/GCF_048569035.1/sequence_report.jsonl
+00eaa4727295785e153bf71673a099ea  ncbi_dataset/data/dataset_catalog.json
